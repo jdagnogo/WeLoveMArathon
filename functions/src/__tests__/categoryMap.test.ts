@@ -17,6 +17,17 @@ describe("categoryForDescription", () => {
     expect(categoryForDescription("#Theater downtown")).toBe("Theaters");
   });
 
+  it("matches the Kids category", () => {
+    expect(categoryForDescription("Face painting #Kids")).toBe("Kids");
+    expect(categoryForDescription("#kid friendly")).toBe("Kids");
+  });
+
+  it("matches the Parties category from both #Party and #Parties", () => {
+    expect(categoryForDescription("Latin night #Party")).toBe("Parties");
+    expect(categoryForDescription("#PARTY")).toBe("Parties");
+    expect(categoryForDescription("DJ set #parties")).toBe("Parties");
+  });
+
   it("returns null when no recognized hashtag is present", () => {
     expect(categoryForDescription("Just a regular description, no tags")).toBeNull();
     expect(categoryForDescription("#notacategory")).toBeNull();

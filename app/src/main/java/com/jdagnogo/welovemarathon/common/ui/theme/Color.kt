@@ -40,6 +40,8 @@ val EventCultureColor = Color(0xFFFBE983) // Citron
 val EventCharityColor = Color(0xFFB99AFF) // Wisteria
 val EventCinemaColor = Color(0xFFC2C2C2) // Graphite
 val EventTalksColor = Color(0xFFCABDBF) // Birch
+val EventKidsColor = Color(0xFF9FE1E7) // Sky
+val EventPartiesColor = Color(0xFFF691B2) // Bubblegum
 
 // No category picked (colorId unset, or not one of the 8 mapped swatches) -
 // a fixed blue rather than a color pulled from anywhere else.

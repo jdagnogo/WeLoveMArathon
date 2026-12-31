@@ -25,6 +25,10 @@ const CATEGORY_DEFINITIONS: CategoryDefinition[] = [
   { hashtag: "culture", label: "Culture" },
   { hashtag: "talks", label: "Talks & Seminars" },
   { hashtag: "charity", label: "Charity & Volunteering" },
+  { hashtag: "kids", label: "Kids" },
+  { hashtag: "parties", label: "Parties" },
+  // "party" -> "partys" doesn't match "parties", so the singular is listed explicitly.
+  { hashtag: "party", label: "Parties" },
 ];
 
 const BY_HASHTAG = new Map(CATEGORY_DEFINITIONS.map((def) => [def.hashtag, def.label]));

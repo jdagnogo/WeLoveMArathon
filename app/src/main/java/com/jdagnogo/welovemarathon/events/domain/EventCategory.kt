@@ -3,8 +3,10 @@ package com.jdagnogo.welovemarathon.events.domain
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AccountBalance
 import androidx.compose.material.icons.filled.Celebration
+import androidx.compose.material.icons.filled.ChildCare
 import androidx.compose.material.icons.filled.Movie
 import androidx.compose.material.icons.filled.MusicNote
+import androidx.compose.material.icons.filled.Nightlife
 import androidx.compose.material.icons.filled.School
 import androidx.compose.material.icons.filled.SportsSoccer
 import androidx.compose.material.icons.filled.TheaterComedy
@@ -15,7 +17,9 @@ import com.jdagnogo.welovemarathon.common.ui.theme.EventCharityColor
 import com.jdagnogo.welovemarathon.common.ui.theme.EventCinemaColor
 import com.jdagnogo.welovemarathon.common.ui.theme.EventCultureColor
 import com.jdagnogo.welovemarathon.common.ui.theme.EventFestivalsColor
+import com.jdagnogo.welovemarathon.common.ui.theme.EventKidsColor
 import com.jdagnogo.welovemarathon.common.ui.theme.EventMusicColor
+import com.jdagnogo.welovemarathon.common.ui.theme.EventPartiesColor
 import com.jdagnogo.welovemarathon.common.ui.theme.EventSportsColor
 import com.jdagnogo.welovemarathon.common.ui.theme.EventTalksColor
 import com.jdagnogo.welovemarathon.common.ui.theme.EventTheatersColor
@@ -30,7 +34,9 @@ import com.jdagnogo.welovemarathon.common.ui.theme.EventTheatersColor
 enum class EventCategory(val label: String, val emoji: String, val icon: ImageVector, val color: Color) {
     THEATERS("Theaters", "🎭", Icons.Filled.TheaterComedy, EventTheatersColor),
     MUSIC("Music", "🎵", Icons.Filled.MusicNote, EventMusicColor),
+    PARTIES("Parties", "🪩", Icons.Filled.Nightlife, EventPartiesColor),
     FESTIVALS("Festivals", "🎪", Icons.Filled.Celebration, EventFestivalsColor),
+    KIDS("Kids", "🧸", Icons.Filled.ChildCare, EventKidsColor),
     CINEMA("Cinema", "🎬", Icons.Filled.Movie, EventCinemaColor),
     SPORTS("Sports", "⚽", Icons.Filled.SportsSoccer, EventSportsColor),
     CULTURE("Culture", "🏛️", Icons.Filled.AccountBalance, EventCultureColor),
