@@ -13,7 +13,7 @@ android {
 
     defaultConfig {
         applicationId "com.jdagnogo.welovemarathon"
-        minSdk 21
+        minSdk 24
         targetSdkVersion 36
         versionCode 122
         versionName "1.2.2"
@@ -152,7 +152,7 @@ dependencies {
     //Gson
     implementation 'com.google.code.gson:gson:2.10'
 
-    // java.time support on minSdk 21 (used by the events feature for date grouping)
+    // java.time support on minSdk 24 (used by the events feature for date grouping)
     coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.4'
 }
 // Allow references to generated code
